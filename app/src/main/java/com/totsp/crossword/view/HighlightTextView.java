@@ -11,7 +11,7 @@ import android.util.DisplayMetrics;
 import android.view.WindowManager;
 import android.widget.TextView;
 
-import com.totsp.crossword.shortyz.R;
+import com.totsp.crossword.hotnz.R;
 
 
 public class HighlightTextView extends TextView {

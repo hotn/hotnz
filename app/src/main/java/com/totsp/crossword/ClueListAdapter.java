@@ -11,7 +11,7 @@ import android.widget.TextView;
 
 import com.totsp.crossword.puz.Box;
 import com.totsp.crossword.puz.Playboard.Clue;
-import com.totsp.crossword.shortyz.R;
+import com.totsp.crossword.hotnz.R;
 import com.totsp.crossword.shortyz.ShortyzApplication;
 
 import java.util.Arrays;

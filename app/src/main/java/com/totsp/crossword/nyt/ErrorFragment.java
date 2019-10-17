@@ -6,7 +6,7 @@ import android.view.View;
 import android.view.ViewGroup;
 
 import com.totsp.crossword.firstrun.SlideFragment;
-import com.totsp.crossword.shortyz.R;
+import com.totsp.crossword.hotnz.R;
 
 /**
  * Created by rcooper on 6/2/17.

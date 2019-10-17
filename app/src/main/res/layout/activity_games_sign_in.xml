@@ -36,7 +36,7 @@
         android:layout_below="@+id/signButtons"
         android:layout_centerHorizontal="true"
         android:visibility="gone"
-        android:text="I don't want to use Play with Shortyz" />
+        android:text="I don't want to use Play with HotNz" />
 
 <!-- sign-out button -->
 

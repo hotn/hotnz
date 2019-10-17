@@ -184,7 +184,7 @@
 
 	<com.jenzz.materialpreference.CheckBoxPreference
 		android:title="Download new puzzles in background"
-		android:summary="Periodically download new puzzles in the background, even when Shortyz is not in use."
+		android:summary="Periodically download new puzzles in the background, even when HotNz is not in use."
 		android:key="backgroundDownload"
 		android:defaultValue="false"
 		/>
@@ -270,7 +270,7 @@
 	<com.jenzz.materialpreference.CheckBoxPreference
 		android:title="Scroll To Clue"
 		android:defaultValue="false"
-		android:summary="Toggles the auto-scrolling to the selected clue in the clues list mode. (Works like Shortyz 1)"
+		android:summary="Toggles the auto-scrolling to the selected clue in the clues list mode. (Works like HotNz 1)"
 		android:key="snapClue"
 	/>
 	
@@ -296,6 +296,12 @@
 		android:key="preserveCorrectLettersInShowErrors"
 		/>
 
+	<com.jenzz.materialpreference.CheckBoxPreference
+		android:title="Start puzzles with errors hidden"
+		android:defaultValue="true"
+		android:summary="Ensures errors are hidden when starting a puzzle so an accidental typo doesn't count against you."
+		android:key="hideErrorsOnStart"
+		/>
 
 	<com.jenzz.materialpreference.CheckBoxPreference
 		android:title="Space Changes Direction"
@@ -383,7 +389,7 @@
 		android:key="clearGmail" />
 	
 	<PreferenceCategory
-		android:title="About Shortyz">
+		android:title="About HotNz">
 	
 	<Preference
 	 	android:title="Release Notes" 

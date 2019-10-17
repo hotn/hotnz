@@ -22,7 +22,7 @@ import android.widget.TextView;
 import com.totsp.crossword.net.Downloader;
 import com.totsp.crossword.net.Downloaders;
 import com.totsp.crossword.net.DummyDownloader;
-import com.totsp.crossword.shortyz.R;
+import com.totsp.crossword.hotnz.R;
 
 import java.util.Calendar;
 import java.util.Date;

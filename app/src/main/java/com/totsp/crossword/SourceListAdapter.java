@@ -9,7 +9,7 @@ import android.view.ViewGroup;
 import android.widget.BaseAdapter;
 import android.widget.TextView;
 
-import com.totsp.crossword.shortyz.R;
+import com.totsp.crossword.hotnz.R;
 
 
 public class SourceListAdapter extends BaseAdapter {

@@ -6,7 +6,7 @@ import android.view.View;
 import android.view.View.OnClickListener;
 import android.widget.Toast;
 
-import com.totsp.crossword.shortyz.R;
+import com.totsp.crossword.hotnz.R;
 
 public class GamesSignIn extends ShortyzActivity  {
 

@@ -30,3 +30,6 @@ gen
 /*.iws
 local.properties
 fabric.properties
+
+
+/app/release

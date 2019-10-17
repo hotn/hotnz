@@ -72,7 +72,7 @@ public class HttpDownloadActivity extends Activity {
             if (ActivityCompat.shouldShowRequestPermissionRationale(this, Manifest.permission.WRITE_EXTERNAL_STORAGE)) {
                 new AlertDialog.Builder(this)
                         .setTitle("Allow Permissions")
-                        .setMessage("Please allow writing to storage when prompted. Shortyz needs this permission to store downloaded crossword files and cannot work without it.")
+                        .setMessage("Please allow writing to storage when prompted. HotNz needs this permission to store downloaded crossword files and cannot work without it.")
                         .setPositiveButton(android.R.string.ok, new DialogInterface.OnClickListener() {
                             @Override
                             public void onClick(DialogInterface dialogInterface, int i) {

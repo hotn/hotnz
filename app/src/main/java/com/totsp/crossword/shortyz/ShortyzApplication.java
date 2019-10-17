@@ -135,7 +135,7 @@ public class ShortyzApplication extends Application {
 				sendIntent.putExtra(android.content.Intent.EXTRA_EMAIL,
 						new String[] { "kebernet@gmail.com" });
 				sendIntent.putExtra(Intent.EXTRA_SUBJECT,
-						"Shortyz Debug Package");
+						"HotNz Debug Package");
 				sendIntent.putExtra(Intent.EXTRA_STREAM, Uri.fromFile(zip));
 				sendIntent.setType("application/octet-stream");
 				return sendIntent;

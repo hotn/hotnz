@@ -38,7 +38,7 @@ import com.google.android.gms.games.GamesActivityResultCodes;
 import com.google.android.gms.games.GamesClient;
 import com.google.android.gms.games.multiplayer.Invitation;
 import com.google.android.gms.plus.PlusClient;
-import com.totsp.crossword.shortyz.R;
+import com.totsp.crossword.hotnz.R;
 
 import java.security.MessageDigest;
 import java.security.NoSuchAlgorithmException;

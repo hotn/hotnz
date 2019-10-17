@@ -10,7 +10,7 @@ import android.widget.TextView;
 
 import com.totsp.crossword.puz.Box;
 import com.totsp.crossword.puz.Puzzle;
-import com.totsp.crossword.shortyz.R;
+import com.totsp.crossword.hotnz.R;
 import com.totsp.crossword.shortyz.ShortyzApplication;
 
 import java.text.DateFormat;
@@ -77,10 +77,10 @@ public class PuzzleFinishedActivity extends ShortyzActivity {
         final String shareMessage;
         if(puz.getSource() != null && puz.getDate() != null){
         	shareMessage = "I finished the "+puz.getSource()+" crossword for "+ date.format(puz.getDate()) +" in "+
-        		elapsedString +(cheatedBoxes > 0 ? " but got "+cheatedBoxes+ " hints" : "")+" in #Shortyz!";
+        		elapsedString +(cheatedBoxes > 0 ? " but got "+cheatedBoxes+ " hints" : "")+" in #HotNz!";
         } else {
         	shareMessage = "I finished "+puz.getSource()+" in "+
-            		elapsedString +(cheatedBoxes > 0 ? "but got "+cheatedBoxes +" hints" : "")+" with #Shortyz!";
+            		elapsedString +(cheatedBoxes > 0 ? "but got "+cheatedBoxes +" hints" : "")+" with #HotNz!";
         }
         
         TextView elapsedTime = this.findViewById(R.id.elapsed);

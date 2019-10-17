@@ -9,7 +9,7 @@ import android.widget.Adapter;
 import android.widget.ArrayAdapter;
 import android.widget.BaseAdapter;
 
-import com.totsp.crossword.shortyz.R;
+import com.totsp.crossword.hotnz.R;
 
 
 public class SeparatedListAdapter extends BaseAdapter {

@@ -14,7 +14,7 @@ import com.google.common.base.Function;
 import com.google.common.base.Splitter;
 import com.google.common.collect.Lists;
 import com.totsp.crossword.ShortyzActivity;
-import com.totsp.crossword.shortyz.R;
+import com.totsp.crossword.hotnz.R;
 import com.totsp.crossword.shortyz.ShortyzApplication;
 import com.totsp.crossword.versions.AndroidVersionUtils;
 

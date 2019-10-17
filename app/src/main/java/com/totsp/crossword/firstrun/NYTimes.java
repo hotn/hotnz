@@ -10,7 +10,7 @@ import android.widget.Button;
 import android.widget.TextView;
 
 import com.totsp.crossword.nyt.LoginActivity;
-import com.totsp.crossword.shortyz.R;
+import com.totsp.crossword.hotnz.R;
 import com.totsp.crossword.shortyz.ShortyzApplication;
 
 /**

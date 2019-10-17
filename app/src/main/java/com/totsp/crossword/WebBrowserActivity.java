@@ -15,7 +15,7 @@ import android.webkit.WebViewClient;
 import android.widget.Button;
 import android.widget.EditText;
 
-import com.totsp.crossword.shortyz.R;
+import com.totsp.crossword.hotnz.R;
 
 @SuppressWarnings("SetJavaScriptEnabled")
 public class WebBrowserActivity extends ShortyzActivity {

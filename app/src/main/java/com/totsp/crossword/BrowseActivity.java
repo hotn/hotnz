@@ -41,8 +41,8 @@ import com.totsp.crossword.net.Downloaders;
 import com.totsp.crossword.net.Scrapers;
 import com.totsp.crossword.puz.Puzzle;
 import com.totsp.crossword.puz.PuzzleMeta;
-import com.totsp.crossword.shortyz.BuildConfig;
-import com.totsp.crossword.shortyz.R;
+import com.totsp.crossword.hotnz.BuildConfig;
+import com.totsp.crossword.hotnz.R;
 import com.totsp.crossword.shortyz.ShortyzApplication;
 import com.totsp.crossword.view.CircleProgressBar;
 import com.totsp.crossword.view.recycler.RecyclerItemClickListener;
@@ -426,7 +426,7 @@ public class BrowseActivity extends ShortyzActivity implements RecyclerItemClick
             if (ActivityCompat.shouldShowRequestPermissionRationale(this, Manifest.permission.WRITE_EXTERNAL_STORAGE)) {
                 new AlertDialog.Builder(this)
                         .setTitle("Allow Permissions")
-                        .setMessage("Please allow writing to storage when prompted. Shortyz needs this permission to store downloaded crossword files and cannot work without it.")
+                        .setMessage("Please allow writing to storage when prompted. HotNz needs this permission to store downloaded crossword files and cannot work without it.")
                         .setPositiveButton(android.R.string.ok, new DialogInterface.OnClickListener() {
                             @Override
                             public void onClick(DialogInterface dialogInterface, int i) {

@@ -44,7 +44,7 @@ import com.totsp.crossword.puz.Playboard.Clue;
 import com.totsp.crossword.puz.Playboard.Position;
 import com.totsp.crossword.puz.Playboard.Word;
 import com.totsp.crossword.puz.Puzzle;
-import com.totsp.crossword.shortyz.R;
+import com.totsp.crossword.hotnz.R;
 import com.totsp.crossword.shortyz.ShortyzApplication;
 import com.totsp.crossword.view.PlayboardRenderer;
 import com.totsp.crossword.view.ScrollingImageView;
@@ -197,7 +197,8 @@ public class PlayActivity extends ShortyzActivity {
         utils.holographic(this);
         utils.finishOnHomeButton(this);
 
-        this.showErrors = this.prefs.getBoolean("showErrors", false);
+        //this.showErrors = this.prefs.getBoolean("showErrors", false);
+        this.showErrors = !this.prefs.getBoolean("hideErrorsOnStart", true);
         setDefaultKeyMode(Activity.DEFAULT_KEYS_DISABLE);
 
         MovementStrategy movement = this.getMovementStrategy();

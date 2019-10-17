@@ -8,7 +8,7 @@ import android.view.MenuItem;
 import android.view.View;
 import android.webkit.WebView;
 
-import com.totsp.crossword.shortyz.R;
+import com.totsp.crossword.hotnz.R;
 import com.totsp.crossword.versions.AndroidVersionUtils;
 import com.totsp.crossword.view.recycler.ShowHideOnScroll;
 
