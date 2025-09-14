@@ -24,7 +24,7 @@ public class ClueListAdapter extends ArrayAdapter {
     private final int highlight;
     private final int highlightLine;
     private final int normalLineText;
-    public int textSize = 14;
+    public int textSize = 36;
     private Clue highlightClue;
     private Context context;
     private HashMap<Integer, Box[]> cache = new HashMap<Integer, Box[]>();

@@ -5,7 +5,7 @@
 
 	<TextView android:id="@+id/clueLine" android:layout_width="fill_parent"
 		android:layout_height="wrap_content"
-		android:textSize="12dip" android:minLines="2" android:maxLines="4"
+		android:textSize="18sp" android:minLines="2" android:maxLines="4"
 		android:textColor="#FFFFFF"
         android:background="#2C2C2C"
 		android:visibility="gone" />
@@ -18,7 +18,7 @@
 
 		<TextView android:id="@+id/acrossLabel" android:layout_width="fill_parent"
 			android:layout_height="wrap_content" android:text="Across"
-			android:textStyle="bold" android:textSize="16dp" 
+			android:textStyle="bold" android:textSize="16sp"
 			android:gravity="center_horizontal"/>
 		<Gallery android:id="@+id/acrossListGal" android:layout_width="fill_parent"
 			android:spacing="0dp"
@@ -26,7 +26,7 @@
 		<TextView android:id="@+id/downLabel" android:layout_width="fill_parent"
 			android:layout_height="wrap_content" android:text="Down"
 			android:textStyle="bold"
-            android:textSize="16dp"
+            android:textSize="16sp"
 			android:gravity="center_horizontal"/>
 
 		<Gallery android:id="@+id/downListGal" android:layout_width="fill_parent"

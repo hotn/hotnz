@@ -365,6 +365,7 @@ public class PlayActivity extends ShortyzActivity {
                 }
             }
             if(this.clue != null) {
+                this.clue.setTextSize(36);
                 this.clue.setClickable(true);
                 this.clue.setOnClickListener(new OnClickListener() {
                     public void onClick(View arg0) {

@@ -10,20 +10,20 @@
     android:background="@color/background_light">
 
     <TextView android:id="@+id/clueLine"
-        android:textSize="14dp"
+        android:textSize="36sp"
         android:layout_width="fill_parent"
         android:layout_height="wrap_content"
         android:layout_marginTop="3dp"
         android:gravity="center_horizontal"
-        android:textColor="@color/textColorPrimary"/>
+        android:textColor="#00FF00"/>
 
     <TextView android:id="@+id/clueWord"
-        android:textSize="8dp"
+        android:textSize="36sp"
         android:typeface="monospace"
         android:layout_width="fill_parent"
         android:layout_height="wrap_content"
         android:layout_marginBottom="3dp"
         android:gravity="center_horizontal"
-        android:textColor="@color/textColorSecondary"/>
+        android:textColor="#0000FF"/>
 
 </LinearLayout>
